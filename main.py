@@ -41,7 +41,7 @@ from src.auth import (
     current_credentials,
     current_project_id,
 )
-from mcp.server.sse import SseServerTransport
+from mcp.server.sse import SseServerTransport  # type: ignore[import-untyped]
 
 # -----------------------------------------------------------------------
 # Import tool modules — each module registers its tools on the shared
